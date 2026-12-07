@@ -6,3 +6,4 @@
 
 # But do not ignore the main.pdf file
 !*/report/main.pdf
+\data
